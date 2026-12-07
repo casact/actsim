@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "actsim"
-version = "0.1.0.4"
+version = "0.1.0.5"
 description = "Of the Actuary, By the Actuary, For the Actuary: A ZNSTARS Python package for actuarial risk modeling and simulation"
 authors = [
     { name = "Juntao Zhang"},
@@ -12,7 +12,7 @@ authors = [
 ]
 license = {text = "Apache License 2.0"}
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 dependencies = [
     "numpy>=1.26",
     "scipy>=1.7",
